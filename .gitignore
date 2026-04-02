@@ -1,0 +1,21 @@
+# 构建产物
+build/
+.qtcreator/
+
+# 编译器缓存
+*.obj
+*.o
+*.exe
+*.dll
+*.lib
+*.a
+
+# IDE 文件
+.vscode/
+.idea/
+*.user
+
+# OS 文件
+Thumbs.db
+Desktop.ini
+.DS_Store
